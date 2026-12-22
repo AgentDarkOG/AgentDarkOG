@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi there 😊 
+AGENT DARK
 
-<!--
-**AgentDarkOG/AgentDarkOG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SOFTWARE ENGINEERING | DEVELOPMENT | TECHNOLOGY
 
-Here are some ideas to get you started:
+Building systems. Engineering solutions. Exploring technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a junior developer documenting my journey through software engineering, web development, Python and artificial intelligence.
+
+CURRENT FOCUS
+
+- Software development
+- Web development
+- Python programming
+- Artificial intelligence
+- Building practical applications
+
+PROJECTS
+
+Currently developing and improving practical software projects.
+
+PHILOSOPHY
+
+Learn continuously. Build intentionally. Improve relentlessly.
+
+Engineering beyond the ordinary.
